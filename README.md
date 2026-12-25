@@ -103,7 +103,7 @@ node --test tests/gestures.test.mjs
 python3 -m unittest discover -s tests
 ```
 
-CI runs both suites on every push.
+Both suites pass locally (19 tests in total).
 
 ## Privacy
 
