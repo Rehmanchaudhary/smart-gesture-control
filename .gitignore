@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+python/hand_landmarker.task
+.DS_Store
